@@ -2,19 +2,19 @@
 layout: post
 title: Accounting-এর ৭টি মূল বিষয়
 subtitle: সহজভাবে
-image: /image-8.png
+image: /img/accounting.png
 tags: [accounting]
 permalink: /accounting/
 ---
 
-### 📊 Accounting-এর ৭টি মূল বিষয় (সহজভাবে)
+#### 📊 Accounting-এর ৭টি মূল বিষয় (সহজভাবে)
 
 Accounting মূলত দুইটা রিপোর্টে ভাগ হয়:
 
 - 📘 **Balance Sheet (BS)** → কোম্পানির অবস্থা (কি আছে, কি দেনা)
 - 📗 **Income Statement (IS)** → আয়-ব্যয়ের হিসাব
 
-### 1️⃣ CURRENT ASSETS (চলতি সম্পদ)
+#### 1️⃣ CURRENT ASSETS (চলতি সম্পদ)
 
 👉 যেগুলো ১ বছরের মধ্যে cash-এ রূপান্তর করা যায়
 
@@ -25,17 +25,13 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Accounts receivable (গ্রাহকের কাছে পাওনা টাকা)
 - Inventory (স্টক পণ্য)
 
-#### 🔹 DR/CR:
-
-👉 **Debit (DR)**
-
 #### 🧠 সহজভাবে:
 
 👉 “যা দ্রুত টাকা হয়ে যাবে”
 
 ---
 
-### 2️⃣ NON-CURRENT ASSETS (দীর্ঘমেয়াদী সম্পদ)
+#### 2️⃣ NON-CURRENT ASSETS (দীর্ঘমেয়াদী সম্পদ)
 
 👉 যেগুলো ১ বছরের বেশি সময় ধরে ব্যবহার করা হয়
 
@@ -46,17 +42,13 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Machinery
 - Furniture
 
-#### 🔹 DR/CR:
-
-👉 **Debit (DR)**
-
 #### 🧠 সহজভাবে:
 
 👉 “দীর্ঘদিন ব্যবহার করার জিনিস”
 
 ---
 
-### 3️⃣ CURRENT LIABILITY (চলতি দায়)
+#### 3️⃣ CURRENT LIABILITY (চলতি দায়)
 
 👉 যেগুলো ১ বছরের মধ্যে পরিশোধ করতে হবে
 
@@ -66,17 +58,13 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Short-term loan
 - Bills payable
 
-#### 🔹 DR/CR:
-
-👉 **Credit (CR)**
-
 #### 🧠 সহজভাবে:
 
 👉 “যা দ্রুত শোধ করতে হবে”
 
 ---
 
-### 4️⃣ NON-CURRENT LIABILITY (দীর্ঘমেয়াদী দায়)
+#### 4️⃣ NON-CURRENT LIABILITY (দীর্ঘমেয়াদী দায়)
 
 👉 যেগুলো ১ বছরের পরে পরিশোধ করতে হবে
 
@@ -85,17 +73,13 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Bank loan (long-term)
 - Bonds payable
 
-#### 🔹 DR/CR:
-
-👉 **Credit (CR)**
-
 #### 🧠 সহজভাবে:
 
 👉 “দীর্ঘ সময় পরে শোধ”
 
 ---
 
-### 5️⃣ EQUITY (মালিকানা / পুঁজি)
+#### 5️⃣ EQUITY (মালিকানা / পুঁজি)
 
 👉 ব্যবসার মালিকের অংশ
 
@@ -104,9 +88,6 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Owner’s capital
 - Retained earnings
 
-#### 🔹 DR/CR:
-
-👉 **Credit (CR)**
 
 #### 🧠 সহজভাবে:
 
@@ -114,7 +95,7 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 
 ---
 
-### 6️⃣ REVENUE (আয়)
+#### 6️⃣ REVENUE (আয়)
 
 👉 ব্যবসা থেকে যা আয় হয়
 
@@ -123,9 +104,6 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Product sale
 - Service income
 
-#### 🔹 DR/CR:
-
-👉 **Credit (CR)**
 
 #### 🧠 সহজভাবে:
 
@@ -133,7 +111,7 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 
 ---
 
-### 7️⃣ EXPENSES (ব্যয়)
+#### 7️⃣ EXPENSES (ব্যয়)
 
 👉 ব্যবসা চালাতে যা খরচ হয়
 
@@ -143,9 +121,6 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - Salary
 - Electricity bill
 
-#### 🔹 DR/CR:
-
-👉 **Debit (DR)**
 
 #### 🧠 সহজভাবে:
 
@@ -164,15 +139,15 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 
 #### 🧠 পুরো flow এক নজরে
 
-| Category              | মানে               | DR/CR | Report |
-| --------------------- | ------------------ | ----- | ------ |
-| Current Assets        | স্বল্পমেয়াদী সম্পদ | DR    | BS     |
-| Non-Current Assets    | দীর্ঘমেয়াদী সম্পদ  | DR    | BS     |
-| Current Liability     | স্বল্পমেয়াদী দায়   | CR    | BS     |
-| Non-Current Liability | দীর্ঘমেয়াদী দায়    | CR    | BS     |
-| Equity                | মালিকের পুঁজি      | CR    | BS     |
-| Revenue               | আয়                 | CR    | IS     |
-| Expenses              | খরচ                | DR    | IS     |
+| Category | বাংলা অর্থ | DR / CR | Statement |
+|:--|:--|:--:|:--|
+| Current Assets | স্বল্পমেয়াদী সম্পদ | DR | Balance Sheet |
+| Non-Current Assets | দীর্ঘমেয়াদী সম্পদ | DR | Balance Sheet |
+| Current Liabilities | স্বল্পমেয়াদী দায় | CR | Balance Sheet |
+| Non-Current Liabilities | দীর্ঘমেয়াদী দায় | CR | Balance Sheet |
+| Equity | মালিকের পুঁজি | CR | Balance Sheet |
+| Revenue | আয় | CR | Income Statement |
+| Expenses | খরচ | DR | Income Statement |
 
 ---
 
@@ -188,7 +163,7 @@ Accounting মূলত দুইটা রিপোর্টে ভাগ হ�
 - বিক্রি করে আয় → Revenue
 - দোকান ভাড়া → Expense
 
-### 🔵 Current Assets (চলতি সম্পদ)
+#### 🔵 Current Assets (চলতি সম্পদ)
 
 #### 🔹 1) CASH AND EQUIVALENTS (ch_code: 1)
 
@@ -353,11 +328,11 @@ Fixed Asset সময়ের সাথে মূল্য হারায়।
 
 #### 🔵 Current vs Non-Current পার্থক্য
 
-| বিষয়         | Current Asset                    | Non-Current Asset        |
-| ------------ | -------------------------------- | ------------------------ |
-| সময়কাল       | ১ বছরের মধ্যে নগদে রূপান্তরযোগ্য | ১ বছরের বেশি সময় ব্যবহৃত |
-| উদাহরণ       | Cash, Receivable                 | Building, Machine        |
-| Depreciation | হয় না                            | হয়                       |
+| বিষয় | Current Asset | Non-Current Asset |
+|:--|:--|:--|
+| সময়কাল | ১ বছরের মধ্যে নগদে রূপান্তরযোগ্য বা ব্যবহারযোগ্য | ১ বছরের বেশি সময় ধরে ব্যবহৃত |
+| উদাহরণ | Cash, Receivable, Inventory | Building, Machinery |
+| Depreciation | সাধারণত হয় না | প্রযোজ্য ক্ষেত্রে হয় |
 
 ---
 
@@ -372,7 +347,7 @@ Fixed Asset সময়ের সাথে মূল্য হারায়।
 
 এগুলো মূলত আপনার কোম্পানির **স্বল্পমেয়াদী দেনা**।
 
-### 🔵 Current Liability কী?
+#### 🔵 Current Liability কী?
 
 সহজ ভাষায়:
 
@@ -490,13 +465,14 @@ NCL = Non-Current Liability থেকে আসা বর্তমান অং�
 
 #### 🔵 সহজ ভাষায় পুরো বিষয়
 
-| Current Assets      | = আপনার কাছে আসবে টাকা |
-| ------------------- | ---------------------- |
-| Current Liabilities | = আপনাকে দিতে হবে টাকা |
+| Category | সহজ অর্থ |
+|:--|:--|
+| Current Assets | আপনার কাছে আসবে বা স্বল্পমেয়াদে ব্যবহারযোগ্য অর্থ |
+| Current Liabilities | আপনাকে স্বল্পমেয়াদে পরিশোধ করতে হবে এমন অর্থ |
 
 ---
 
-### 🔵 Non-Current Liability কী?
+#### 🔵 Non-Current Liability কী?
 
 👉 যেসব দেনা **১ বছরের বেশি সময় পরে পরিশোধ করতে হবে**, সেগুলো Non-Current Liability।
 
@@ -565,11 +541,11 @@ Current Liability
 
 #### 🔵 Loan vs Long Term Loan পার্থক্য
 
-| Loan                         | Long Term Loan           |
-| ---------------------------- | ------------------------ |
-| সাধারণ নাম                   | নির্দিষ্ট দীর্ঘমেয়াদি ঋণ |
-| Parent Head হতে পারে         | সাব-ক্যাটাগরি হতে পারে   |
-| স্বল্প/দীর্ঘ দুইটাই হতে পারে | শুধুমাত্র ১ বছরের বেশি   |
+| বিষয় | Loan | Long Term Loan |
+|:--|:--|:--|
+| অর্থ | সাধারণ ঋণ | নির্দিষ্ট দীর্ঘমেয়াদি ঋণ |
+| Account Structure | Parent Head হতে পারে | Sub-category হতে পারে |
+| সময়কাল | স্বল্পমেয়াদি বা দীর্ঘমেয়াদি উভয়ই হতে পারে | সাধারণত ১ বছরের বেশি মেয়াদি |
 
 ---
 
@@ -591,7 +567,7 @@ Current Liability
 
 ---
 
-# 🔵 Equity Assets (কোম্পানির মালিকদের অংশ বা দাবি)
+#### 🔵 Equity Assets (কোম্পানির মালিকদের অংশ বা দাবি)
 
 👉 **Equity মানে** হলো কোম্পানির মালিকদের অংশ বা দাবি।
 সহজভাবে:
@@ -678,12 +654,12 @@ Equity = ১৫ লাখ
 
 #### 🔵 সহজ ভাষায় পুরো কাঠামো
 
-| অংশ                 | মানে                     |
-| ------------------- | ------------------------ |
-| Share Capital       | মালিকের বিনিয়োগ          |
-| Retained Earnings   | জমাকৃত লাভ               |
-| Share Money Deposit | অস্থায়ী শেয়ার আবেদন টাকা |
-| Opening Balance     | আগের বছরের Carry Forward |
+| অংশ | বাংলা অর্থ |
+|:--|:--|
+| Share Capital | মালিক বা শেয়ারহোল্ডারদের বিনিয়োগ |
+| Retained Earnings | জমাকৃত লাভ |
+| Share Money Deposit | শেয়ার বরাদ্দের আগে জমা দেওয়া টাকা |
+| Opening Balance | পূর্ববর্তী হিসাবের Carry Forward Balance |
 
 ---
 
@@ -694,7 +670,7 @@ Equity = ১৫ লাখ
 
 তাহলে আপনার কোম্পানির Equity = ১২ লাখ
 
-### 🔵 Revenue (আয়)
+#### 🔵 Revenue (আয়)
 
 **Revenue (আয়)**–এর দুইটি প্রধান শ্রেণি।
 
@@ -737,11 +713,11 @@ Equity = ১৫ লাখ
 
 #### 🔵 Operating vs Non-Operating পার্থক্য
 
-| বিষয়            | Operating Income | Non-Operating Income |
-| --------------- | ---------------- | -------------------- |
-| উৎস             | মূল ব্যবসা       | পার্শ্ব আয়           |
-| নিয়মিত?         | হ্যাঁ            | সবসময় না             |
-| Profit-এ প্রভাব | প্রধান প্রভাব    | অতিরিক্ত প্রভাব      |
+| বিষয় | Operating Income | Non-Operating Income |
+|:--|:--|:--|
+| আয়ের উৎস | মূল ব্যবসায়িক কার্যক্রম | মূল ব্যবসার বাইরের উৎস |
+| নিয়মিততা | সাধারণত নিয়মিত | সবসময় নিয়মিত নয় |
+| Profit-এ প্রভাব | Operating Profit-এ সরাসরি প্রভাব ফেলে | Net Profit-এ প্রভাব ফেলে |
 
 ---
 
@@ -767,7 +743,7 @@ Net Profit                    17,00,000
 
 ---
 
-### 🔵 Expenses (ব্যয়/খরচ)
+#### 🔵 Expenses (ব্যয়/খরচ)
 
 **Expenses (ব্যয়/খরচ)**–এর বিভিন্ন শ্রেণি।
 
@@ -871,7 +847,7 @@ Net Profit                    17,00,000
 
 
 
-### Accounting-এর মূল কাঠামো
+#### Accounting-এর মূল কাঠামো
 
 Accounting-এর সাতটি মূল বিভাগ:
 
@@ -890,7 +866,7 @@ Accounting-এর সাতটি মূল বিভাগ:
 
 ---
 
-### 01. Current Assets — চলতি সম্পদ
+#### 01. Current Assets — চলতি সম্পদ
 
 যেসব সম্পদ সাধারণত ১২ মাসের মধ্যে নগদে রূপান্তরিত হবে, বিক্রি হবে অথবা ব্যবহার হবে, সেগুলো Current Assets।
 
@@ -928,7 +904,7 @@ Accounting-এর সাতটি মূল বিভাগ:
 
 ---
 
-### 02. Non-Current Assets — দীর্ঘমেয়াদি সম্পদ
+#### 02. Non-Current Assets — দীর্ঘমেয়াদি সম্পদ
 
 যেসব সম্পদ ব্যবসায় দীর্ঘদিন ব্যবহার করা হয় এবং সাধারণত এক বছরের মধ্যে বিক্রি বা নগদে রূপান্তরের উদ্দেশ্যে রাখা হয় না, সেগুলো Non-Current Assets।
 
@@ -963,7 +939,7 @@ Accounting-এর সাতটি মূল বিভাগ:
 
 ---
 
-### 03. Current Liabilities — চলতি দায়
+#### 03. Current Liabilities — চলতি দায়
 
 যেসব দায় সাধারণত ১২ মাসের মধ্যে পরিশোধ করতে হবে, সেগুলো Current Liabilities।
 
@@ -1000,7 +976,7 @@ Accounting-এর সাতটি মূল বিভাগ:
 
 ---
 
-### 04. Non-Current Liabilities — দীর্ঘমেয়াদি দায়
+#### 04. Non-Current Liabilities — দীর্ঘমেয়াদি দায়
 
 যেসব দায় ১২ মাসের বেশি সময় পরে পরিশোধ করতে হবে, সেগুলো Non-Current Liabilities।
 
@@ -1036,7 +1012,7 @@ Dr. Bank                  50,00,000
 
 ---
 
-### 05. Equity — মালিকানা ও পুঁজি
+#### 05. Equity — মালিকানা ও পুঁজি
 
 Equity হলো কোম্পানির সম্পদ থেকে মোট দায় বাদ দেওয়ার পর মালিক বা শেয়ারহোল্ডারদের অবশিষ্ট দাবি।
 
@@ -1069,7 +1045,7 @@ Equity হলো কোম্পানির সম্পদ থেকে মো
 
 ---
 
-### 06. Revenue — আয়
+#### 06. Revenue — আয়
 
 Revenue হলো কোম্পানির ব্যবসায়িক কার্যক্রম থেকে অর্জিত আয়।
 
@@ -1101,7 +1077,7 @@ Revenue প্রধানত দুই ভাগে বিভক্ত।
 - Asset Disposal Gain
 - Investment Income
 
-### Income Statement Example
+#### Income Statement Example
 
 | Description | Amount |
 |:--|--:|
@@ -1115,7 +1091,7 @@ Revenue প্রধানত দুই ভাগে বিভক্ত।
 
 ---
 
-### 07. Expenses — ব্যয়
+#### 07. Expenses — ব্যয়
 
 ব্যবসা পরিচালনা, পণ্য উৎপাদন এবং বিক্রির জন্য যে খরচ হয়, সেগুলো Expenses।
 
